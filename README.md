@@ -9,7 +9,7 @@
 
 | 버전 | 문서 |
 |---|---|
-| v0.5 (최신) | 📄 [기획서 v0.5 (웹에서 바로 보기)](https://github.com/kimplayer/BaseBallTacticsGit/blob/main/Docs/고교야구부_전략RPG_기획서_v0.5.md) · [docx](고교야구부_전략RPG_기획서/고교야구부_전략RPG_기획서_v0.5.docx) |
+| v0.5 (최신) | 📄 [PDF](PDF/고교야구부_전략RPG_기획서_v0.5.pdf) · [웹 버전](https://github.com/kimplayer/BaseBallTacticsGit/blob/main/Docs/고교야구부_전략RPG_기획서_v0.5.md) · [docx](고교야구부_전략RPG_기획서/고교야구부_전략RPG_기획서_v0.5.docx) |
 | v0.1 ~ v0.4 | [개정 이력 폴더](고교야구부_전략RPG_기획서) |
 
 - 🎮 이 기획서로 만든 Unity 시제품: [BaseBallTacticsGit](https://github.com/kimplayer/BaseBallTacticsGit)
@@ -17,11 +17,9 @@
 
 ### ✨ 아판타시아
 머릿속에 이미지를 떠올리지 못하는 '아판타시아' 증상을 소재로, 스토리텔링을 통해 감동을 전하는 게임
-- [아판타시아 게임 기획서 v0.1](아판타시아%20기획서/아판타시아_게임_기획서_v0.1.docx)
+- 📄 [아판타시아 게임 기획서 v0.1 (PDF)](PDF/아판타시아_게임_기획서_v0.1.pdf)
 
 ### ⚾ 야구 로그라이크
 더그아웃 히어로즈의 초기 기획안 (로그라이크 구조로 구상했던 버전)
-- [야구 로그라이크 기획서](야구_로그라이크_기획서.docx)
+- 📄 [야구 로그라이크 기획서 (PDF)](PDF/야구_로그라이크_기획서.pdf)
 
----
-<!-- PDF를 올리면 위 docx 링크를 PDF 링크로 바꿔주세요. 깃허브는 PDF는 바로 보여주지만 docx는 다운로드만 됩니다. -->
